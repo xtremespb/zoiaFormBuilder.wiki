@@ -174,3 +174,86 @@ fieldname: { // unique field name
    type: "select"
 }
 ```
+
+### passwordConfirm
+
+Password confirmation (two password fields which should match each other).
+
+```javascript
+fieldname: { // unique field name
+   label: "", // Label
+   css: "", // additional CSS classes (optional)
+   autofocus: false, // auto focus the field (false/true)
+   helpText: "", // help text (optional)
+   type: "passwordConfirm"
+}
+```
+
+### captcha
+
+Captcha field (display captcha image and text field).
+
+```javascript
+fieldname: { // unique field name
+   label: "", // Label
+   css: "", // additional CSS classes (optional)
+   autofocus: false, // auto focus the field (false/true)
+   helpText: "", // help text (optional)
+   type: "captcha"
+}
+```
+
+### textarea
+
+Text area field.
+
+```javascript
+fieldname: { // unique field name
+   label: "", // Label
+   css: "", // additional CSS classes (optional)
+   autofocus: false, // auto focus the field (false/true)
+   helpText: "", // help text (optional)
+   type: "textarea"
+}
+```
+
+### launcher
+
+Displays a value with a button to the right, can be used as modal window launcher to select a value.
+
+```javascript
+fieldname: { // unique field name
+   label: "", // Label
+   labelBtn: "", // Button label
+   data: "", // Data
+   value: "", // Value
+   css: "", // additional CSS classes (optional)
+   autofocus: false, // auto focus the field (false/true)
+   helpText: "", // help text (optional)
+   type: "textarea"
+}
+```
+
+### buttons
+
+One or more form buttons.
+
+```javascript
+fieldname: { // unique field name
+   css: "", // additional CSS classes (optional)
+   html: "", // additional HTML code (optional)
+   type: "buttons",
+   buttons: []
+}
+```
+
+`buttons` contains an array of your button objects like: 
+
+```javascript
+{
+   name: 'btn1', // Button name
+   label: 'Button 1', // Button label
+   css: '', // Additional classes for button
+   type: 'button' // Button type, e.g. 'submit' or 'button'
+}
+```
