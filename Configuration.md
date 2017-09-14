@@ -265,4 +265,4 @@ fieldname: { // unique field name
 
 # Validation
 
-Read more on field validation [here](https://github.com/xtremespb/zoiaFormBuilder/wiki/Validation).
+Read more on field validation [here](https://github.com/xtremespb/zoiaFormBuilder/wiki/Field-Validation).
