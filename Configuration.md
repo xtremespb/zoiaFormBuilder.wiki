@@ -262,3 +262,7 @@ fieldname: { // unique field name
    type: 'button' // Button type, e.g. 'submit' or 'button'
 }
 ```
+
+# Validation
+
+Read more on field validation [here](https://github.com/xtremespb/zoiaFormBuilder/wiki/Validation).
