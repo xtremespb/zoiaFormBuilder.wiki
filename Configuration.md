@@ -156,6 +156,7 @@ fieldname: { // unique field name
    css: "", // additional CSS classes (optional)
    autofocus: false, // auto focus the field (false/true)
    helpText: "", // help text (optional)
+   validation: {}, // Validation object (optional)
    type: "text" // "text", "email" or "password"
 }
 ```
@@ -170,6 +171,7 @@ fieldname: { // unique field name
    css: "", // additional CSS classes (optional)
    autofocus: false, // auto focus the field (false/true)
    helpText: "", // help text (optional)
+   validation: {}, // Validation object (optional)
    values: ['value1': 'Value 1', 'value2': 'Value 2'] // Array of values
    type: "select"
 }
@@ -185,6 +187,7 @@ fieldname: { // unique field name
    css: "", // additional CSS classes (optional)
    autofocus: false, // auto focus the field (false/true)
    helpText: "", // help text (optional)
+   validation: {}, // Validation object (optional)
    type: "passwordConfirm"
 }
 ```
@@ -199,6 +202,7 @@ fieldname: { // unique field name
    css: "", // additional CSS classes (optional)
    autofocus: false, // auto focus the field (false/true)
    helpText: "", // help text (optional)
+   validation: {}, // Validation object (optional)
    type: "captcha"
 }
 ```
@@ -213,6 +217,7 @@ fieldname: { // unique field name
    css: "", // additional CSS classes (optional)
    autofocus: false, // auto focus the field (false/true)
    helpText: "", // help text (optional)
+   validation: {}, // Validation object (optional)
    type: "textarea"
 }
 ```
